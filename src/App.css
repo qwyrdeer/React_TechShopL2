@@ -1,1 +1,51 @@
-.
+.dataBoxes {
+    display: flex;
+    flex-direction: row;
+    flex-basis: 500px;
+    justify-content: space-around;
+}
+
+.tvSoldClass {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: purple 2px dashed;
+    flex-basis: 300px;
+    min-height: 300px;
+}
+
+.tvStockClass {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: purple 2px dashed;
+    flex-basis: 300px;
+    min-height: 300px;
+}
+
+.tvForSaleClass {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: purple 2px dashed;
+    flex-basis: 300px;
+    min-height: 300px;
+}
+
+.boxBestSelling {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.contentBestSelling {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: purple 2px dashed;
+    min-height: 300px;
+}
