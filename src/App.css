@@ -1,8 +1,10 @@
-.dataBoxes {
+.boxData {
     display: flex;
     flex-direction: row;
     flex-basis: 500px;
     justify-content: space-around;
+    flex-wrap: wrap;
+    min-width: 90vw;
 }
 
 .tvSoldClass {
@@ -35,6 +37,13 @@
     min-height: 300px;
 }
 
+.buttonBox {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    padding: 20px;
+}
+
 .boxBestSelling {
     display: flex;
     justify-content: center;
@@ -44,8 +53,40 @@
 .contentBestSelling {
     display: flex;
     align-items: center;
-    justify-content: center;
-    flex-direction: column;
+    justify-content: space-evenly;
     border: purple 2px dashed;
     min-height: 300px;
+    min-width: 90vw;
+}
+
+.tvbox {
+    display: flex;
+    flex-direction: row;
+}
+
+.boxInventoryList {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.contentInventoryList {
+    display: flex;
+    align-items: center;
+    border: purple 2px dashed;
+    min-width: 900px;
+    max-width: 900px;
+}
+
+.imageContainer {
+    display: flex;
+    justify-content: flex-start;
+    flex-basis: 250px;
+    margin-left: 100px;
+    margin-right: 15px;
+}
+
+.imageSizer {
+    max-width: 250px;
 }
