@@ -41,19 +41,6 @@ function showOutcomeInConsole() {
     });
     console.log(foundSizes);
 
-    // de verkorte versie van 1 keten.
-
-    // const foundSizes = inventory
-    //     .filter(tv => tv.availableSizes.some(size => size >= 65))
-    //     .map(tv => ({
-    //         ...tv,
-    //         availableSizes: tv.availableSizes.filter(size => size >= 65)
-    //     }))
-    //     .map(tv => `${tv.brand} ${tv.type} - ${tv.name} [${tv.availableSizes.join(", ")}]`);
-    //
-    // console.log(foundSizes);
-
-
 }
 
 export default showOutcomeInConsole;
